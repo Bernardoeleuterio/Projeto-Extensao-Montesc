@@ -54,14 +54,10 @@ Cada pessoa treina com **o próprio login** e no **aparelho que vai usar** (comp
 
 | Nome | Função | Perfil no sistema | Assinatura |
 | :--- | :--- | :--- | :--- |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Carlos H. de Souza | ADM | Carlos Souza | *(assinado na via física)* |
+| Edson Teodoro Eleuterio | Diretor | Edson | *(assinado na via física)* |
 
-Instrutor: Bernardo de Moraes Eleuterio  Data: 01/12/2026
+Instrutor: Bernardo de Moraes Eleuterio *(assinado na via física)* — Data: 01/12/2026
 
 ---
 
@@ -75,6 +71,5 @@ Perguntar a cada participante, no fim:
 
 | Nome | 1 | 2 | 3 |
 | :--- | :---: | :--- | :--- |
-| | | | |
-| | | | |
-| | | | |
+| Carlos | Sim | Nada | Nada |
+| Edson | Sim | Financeiro | Nada |

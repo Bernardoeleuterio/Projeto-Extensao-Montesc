@@ -75,9 +75,9 @@ A implantação do sistema foi realizada em **30/11/2026** (5 horas), com a publ
 
 ## 5. Ação de extensão: capacitação
 
-A capacitação presencial da equipe na Eletro Comercial Montesc foi realizada em **01/12/2026** (5 horas), abrangendo demonstração por perfil de uso (eletricistas e gestor), exercícios práticos nos próprios aparelhos de trabalho (celular e computador do escritório), entrega do manual do usuário (`manual-do-usuario.md`) e acompanhamento inicial das primeiras operações, seguindo o roteiro preparado em `treinamento.md`.
+A capacitação presencial da equipe na Eletro Comercial Montesc foi realizada em **01/12/2026** (5 horas), abrangendo demonstração por perfil de uso, exercícios práticos nos próprios aparelhos de trabalho, entrega do manual do usuário (`manual-do-usuario.md`) e acompanhamento inicial das primeiras operações, seguindo o roteiro preparado em `treinamento.md`.
 
-**[PREENCHER se desejar — número de participantes por perfil (lista de presença em anexo), o que funcionou melhor e o que precisou de reforço na avaliação rápida.]**
+Participaram **2 colaboradores**, conforme lista de presença assinada em anexo: **Carlos H. de Souza** (Administrativo) e **Edson Teodoro Eleuterio** (Diretor). Na avaliação rápida aplicada ao final do treinamento, ambos afirmaram ter conseguido realizar os exercícios propostos sozinhos (`Sim`) e responderam **"Nada"** ao serem questionados sobre o que mudariam no sistema. Quanto aos pontos de maior dificuldade, Carlos respondeu **"Nada"** e Edson apontou o módulo **"Financeiro"** como o que exigiu mais atenção inicial — reflexo da maior densidade de conceitos gerenciais (fluxo de caixa e DRE) dessa etapa.
 
 ## 6. Resultados e impacto na comunidade
 
