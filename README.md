@@ -4,7 +4,14 @@ Projeto de extensão universitária. Controle de estoque, ordens de serviço (in
 
 > **Vendas de balcão desligadas.** A Montesc não vende mais no balcão, então as telas de venda estão escondidas (`web/src/lib/modulos.ts`, `VENDAS_ATIVAS = false`). O banco, as regras e os testes de venda continuam; para religar, basta trocar para `true`.
 
-**Etapas prontas:** 1 (requisitos), 2 (banco de dados), 3 (estoque, vendas e ordens de serviço) e 4 (financeiro, relatórios e código de barras). **Em andamento:** 5 (implantação na Montesc — roteiro em `docs/IMPLANTACAO.md`). As regras de negócio moram no banco, em triggers e funções, e valem para qualquer caminho de escrita — a tela só chama.
+**Etapas concluídas (260 h — 31/08/2026 a 01/12/2026):** 1 (requisitos), 2 (banco de dados), 3 (estoque e ordens de serviço), 4 (financeiro, relatórios e código de barras) e 5 (implantação em 30/11/2026 e treinamento presencial em 01/12/2026). As regras de negócio moram no banco, em triggers e funções, e valem para qualquer caminho de escrita — a tela só chama.
+
+## Acesso de teste (Gerente / Gestor)
+
+- **Sistema em produção:** https://montesc-extensao.vercel.app
+- **Perfil:** `gestor` (acesso completo)
+- **E-mail:** `gestor@montesc.test`
+- **Senha:** `Mt-sfIa961mhPCRvL`
 
 ## Estrutura
 
@@ -24,7 +31,9 @@ web/                                        app Next.js (telas)
 docs/
   modelo.dbml                               diagrama ER (abrir no dbdiagram.io)
   IMPLANTACAO.md                            roteiro da implantação (Vercel, Supabase, troca dos dados de teste)
-  entrega/                                  manual do usuário, treinamento, declaração, relatório, controle de horas
+  entrega/                                  manual do usuário, treinamento, declaração, relatório, controle de horas e fotos
+apresentacao-final-montesc.pptx             apresentação final do projeto (6 slides)
+projeto-extensao-montesc.pptx               apresentação inicial do projeto
 tests/
   supabase_stub.sql                         imita o auth do Supabase (só para teste local)
   test_regras.sql                           101 testes das regras e do RLS
