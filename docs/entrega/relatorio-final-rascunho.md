@@ -12,7 +12,7 @@
 | Entidade beneficiada | Eletro Comercial Montesc — Itajaí/SC |
 | Carga horária | 260 horas (registro em `controle-de-horas.xlsx`) |
 | Período | 31/08/2026 a 01/12/2026 |
-| Repositório | https://github.com/Bernardoeleuterio/montesc-extensao |
+| Repositório | https://github.com/Bernardoeleuterio/Projeto-Extensao-Montesc |
 
 ---
 
