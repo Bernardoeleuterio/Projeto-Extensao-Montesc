@@ -1,8 +1,8 @@
 # Treinamento — Sistema Montesc
 
-**Local:** Eletro Comercial Montesc, Itajaí/SC  **Data:** 16/01/2027  **Responsável:** Bernardo de Moraes Eleuterio
+**Local:** Eletro Comercial Montesc, Itajaí/SC  **Data:** 01/12/2026  **Responsável:** Bernardo de Moraes Eleuterio
 
-Duração total: cerca de 1h20, em duas turmas curtas para não parar a empresa inteira.
+Duração total: 5 horas (demonstração em duas turmas por perfil, exercícios práticos nos aparelhos da equipe e acompanhamento inicial).
 Cada pessoa treina com **o próprio login** e no **aparelho que vai usar** (computador do escritório, celular do eletricista).
 
 ---
@@ -61,7 +61,7 @@ Cada pessoa treina com **o próprio login** e no **aparelho que vai usar** (comp
 | | | | |
 | | | | |
 
-Instrutor: Bernardo de Moraes Eleuterio  Data: 16/01/2027
+Instrutor: Bernardo de Moraes Eleuterio  Data: 01/12/2026
 
 ---
 
