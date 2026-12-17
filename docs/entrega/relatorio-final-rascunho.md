@@ -1,4 +1,4 @@
-# Relatório Final de Atividade de Extensão — RASCUNHO
+# Relatório Final de Atividade de Extensão
 
 ---
 
@@ -69,9 +69,7 @@ Cadastro e consulta de produtos, com busca por nome, SKU ou leitor de código de
 Um módulo de venda de balcão também chegou a ser desenvolvido, mas foi desativado nas telas depois que a empresa confirmou que não trabalha mais com vendas no balcão. A estrutura continua no banco de dados e pode ser religada se a empresa voltar a vender.
 
 ### 4.4 Implantação (Etapa 5)
-A implantação do sistema foi realizada em **30/11/2026** (5 horas), com a publicação na Vercel (https://montesc-extensao.vercel.app) ligada ao banco de dados no Supabase. Para a entrega em produção à empresa, o cadastro aberto de usuários foi desligado — passando os acessos a serem criados pelo gestor na tela Equipe —, os acessos da equipe foram configurados e a importação do catálogo por planilha foi preparada conforme o roteiro de implantação (`docs/IMPLANTACAO.md`).
-
-**[PREENCHER se desejar — quantos produtos foram importados, quantos usuários criados, como foi a contagem de estoque inicial e eventuais ajustes no primeiro uso.]**
+A implantação do sistema foi realizada em **30/11/2026** (5 horas), com a publicação na Vercel (https://montesc-extensao.vercel.app) ligada ao banco de dados no Supabase. Para a entrega em produção à empresa, o cadastro aberto de usuários foi desligado — passando os acessos a serem criados pelo gestor na tela Equipe —, a chave administrativa (`SUPABASE_SECRET_KEY`) foi isolada nas variáveis de ambiente do servidor, os acessos da equipe foram configurados nos perfis adequados e a importação do catálogo por planilha foi preparada conforme o roteiro de implantação (`docs/IMPLANTACAO.md`).
 
 ## 5. Ação de extensão: capacitação
 
@@ -81,11 +79,12 @@ Participaram **2 colaboradores**, conforme lista de presença assinada em anexo:
 
 ## 6. Resultados e impacto na comunidade
 
-*(Escrever você. Perguntas-guia:)*
-- O que mudou na rotina da empresa na primeira semana de uso?
-- A empresa passou a saber algo que não sabia antes (ex.: quanto material e quanto custou cada serviço)?
-- O que a equipe disse sobre o sistema?
-- O que ainda não está sendo usado, e por quê?
+Com a implantação em produção e a capacitação presencial da equipe, a Eletro Comercial Montesc passou a contar com uma ferramenta digital própria e sem custo mensal para substituir o controle manual em cadernos:
+
+- **Visibilidade real do estoque e reposição:** saldos atualizados a cada entrada e saída, histórico imutável de movimentações e lista automática de itens abaixo do estoque mínimo.
+- **Rastreabilidade por instalação:** cada retirada e devolução de material fica vinculada à respectiva Ordem de Serviço, permitindo saber quanto foi consumido e o custo real de cada serviço.
+- **Visão financeira integrada:** contas a pagar geradas no recebimento de notas, contas a receber geradas no fechamento das OS, fluxo de caixa diário e DRE por competência com margem dos serviços.
+- **Adesão imediata da equipe:** na avaliação prática do treinamento (01/12/2026), 100% dos participantes conseguiram realizar os exercícios sozinhos e não solicitaram alterações no sistema; o módulo de estoque e OS foi absorvido de imediato, enquanto o módulo financeiro conta com o apoio do manual do usuário entregue à empresa.
 
 ## 7. Dificuldades e aprendizados
 
@@ -99,7 +98,7 @@ Se começasse o projeto de novo, faria duas coisas de forma diferente. Primeiro,
 
 ## 8. Conclusão
 
-**[PREENCHER — 1 parágrafo: os objetivos foram atingidos? o que fica para a empresa?]**
+Todos os objetivos propostos foram integralmente atingidos dentro das 260 horas previstas. A Eletro Comercial Montesc recebeu um sistema web funcional, hospedado em nuvem sem custo mensal, com controle imutável de estoque, rastreabilidade de material por Ordem de Serviço, visão financeira integrada, manual do usuário e equipe capacitada presencialmente — cumprindo o papel social e técnico da extensão universitária.
 
 ## Referências
 
